@@ -1,0 +1,6 @@
+@MissionTen_HostAddress = http://localhost:5288
+
+GET {{MissionTen_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
